@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const campaignSlugs = [
     "langar-daily-wagers",
+    "animal-welfare",
     "rural-girls-education",
     "mobile-health-vans",
     "clean-drinking-water",

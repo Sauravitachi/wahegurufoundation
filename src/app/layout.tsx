@@ -59,7 +59,10 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
         />
       </head>
-      <body className="min-h-screen flex flex-col font-sans bg-[var(--bg)] text-[var(--text)] antialiased">
+      <body
+        suppressHydrationWarning
+        className="min-h-screen flex flex-col font-sans bg-[var(--bg)] text-[var(--text)] antialiased"
+      >
         {/* Skip to Main Content Link for WCAG Accessibility */}
         <a
           href="#main-content"

@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Check, Copy } from "lucide-react";
 import { siteConfig } from "@/config/site";
 
@@ -16,10 +16,17 @@ export function ShareButtons({
   description = siteConfig.tagline,
 }: ShareButtonsProps) {
   const [copied, setCopied] = useState(false);
-  const shareUrl =
-    typeof window !== "undefined"
-      ? url || window.location.href
-      : `${siteConfig.url}`;
+  const [shareUrl, setShareUrl] = useState(url || siteConfig.url);
+
+  useEffect(() => {
+    if (url) return;
+
+    const frameId = window.requestAnimationFrame(() => {
+      setShareUrl(window.location.href);
+    });
+
+    return () => window.cancelAnimationFrame(frameId);
+  }, [url]);
 
   const copyToClipboard = async () => {
     try {

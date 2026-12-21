@@ -18,6 +18,7 @@ interface CampaignListClientProps {
 const CATEGORIES: (CampaignCategory | "All")[] = [
   "All",
   "Hunger Relief",
+  "Animal Welfare",
   "Education",
   "Healthcare",
   "Environment",

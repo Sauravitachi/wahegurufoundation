@@ -89,7 +89,7 @@ src/
 ## Quick Start
 
 ### 1. Prerequisites
-- Node.js 18.18+ (tested on Node v24)
+- Node.js 22.12+ (tested on Node v24)
 - `pnpm` 9+ / 12+
 
 ### 2. Installation

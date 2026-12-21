@@ -4,7 +4,8 @@ export type CampaignCategory =
   | "Hunger Relief"
   | "Environment"
   | "Disaster Relief"
-  | "Livelihoods";
+  | "Livelihoods"
+  | "Animal Welfare";
 
 export type CampaignStatus = "active" | "urgent" | "completed";
 

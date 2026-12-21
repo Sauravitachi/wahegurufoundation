@@ -38,6 +38,40 @@ export const campaigns: Campaign[] = [
     ],
   },
   {
+    id: "animal-welfare",
+    slug: "animal-welfare",
+    title: "Animal Welfare Seva: Daily Feeding, Rescue & Care for Street Animals",
+    category: "Animal Welfare",
+    summary:
+      "Providing daily nutritious meals, clean drinking water, roadside emergency rescue, and basic veterinary care for stray and injured animals.",
+    story:
+      "Compassion for all living beings lies at the heart of Sarbat Da Bhala. Thousands of street dogs, cows, and injured animals struggle each day with hunger, dehydration, traffic injuries, and harsh weather. Our sevadars conduct daily feeding rounds with nutritious food and clean water bowls, respond to roadside rescue calls, and support first aid, vaccination, and sterilization care with local veterinarians. Your contribution helps fund dry food, biscuits, medicines, reflective collars, and safe transport for animals in urgent need.",
+    goal: 1500000,
+    raised: 920000,
+    donorsCount: 640,
+    image: "/gallary/gallary140.png",
+    status: "urgent",
+    urgencyBadge: "High Need",
+    isFeatured: true,
+    taxBenefits: true,
+    suggestedAmounts: [500, 1200, 2500, 5000],
+    updates: [
+      {
+        date: "2026-09-18",
+        title: "Daily Street Feeding Route Expanded",
+        description:
+          "Extended morning and evening feeding rounds across additional local sectors, covering over 150 street dogs and cattle daily.",
+      },
+      {
+        date: "2026-08-12",
+        title: "Roadside First-Aid & Water Bowl Drive",
+        description:
+          "Placed fresh drinking water bowls at key roadside points and stocked rescue vehicles with antiseptic sprays, bandages, and dry food packs.",
+      },
+    ],
+    gallery: ["/gallary/gallary140.png"],
+  },
+  {
     id: "rural-girls-education",
     slug: "rural-girls-education",
     title: "Rural Girls Scholarship: Educating the Next Generation",
