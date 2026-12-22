@@ -33,9 +33,7 @@ export const defaultSeo: Metadata = {
     images: [
       {
         url: siteConfig.ogImage,
-        width: 1200,
-        height: 630,
-        alt: siteConfig.name,
+        alt: `${siteConfig.name} community langar seva`,
       },
     ],
   },

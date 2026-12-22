@@ -33,8 +33,6 @@ export function constructMetadata({
       images: [
         {
           url: image.startsWith("http") ? image : `${siteConfig.url}${image}`,
-          width: 1200,
-          height: 630,
           alt: title || siteConfig.name,
         },
       ],
@@ -66,11 +64,32 @@ export function getOrganizationSchema() {
     "@type": "NGO",
     name: siteConfig.name,
     alternateName: siteConfig.shortName,
+    legalName: siteConfig.legal.registeredName,
     url: siteConfig.url,
     logo: `${siteConfig.url}/brand/logo.svg`,
     description: siteConfig.description,
+    areaServed: [
+      { "@type": "City", name: "Mohali" },
+      { "@type": "City", name: "Chandigarh" },
+      { "@type": "AdministrativeArea", name: "Punjab" },
+      { "@type": "Country", name: "India" },
+    ],
+    knowsAbout: [
+      "Education and literacy programs",
+      "Community healthcare",
+      "Langar and food relief",
+      "Disaster relief",
+      "Sikh seva and humanitarian aid",
+    ],
     telephone: siteConfig.contact.phone,
     email: siteConfig.contact.email,
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: siteConfig.contact.phone,
+      email: siteConfig.contact.email,
+      contactType: "donor and volunteer enquiries",
+      url: `${siteConfig.url}/contact`,
+    },
     address: {
       "@type": "PostalAddress",
       streetAddress: siteConfig.contact.address.street,
@@ -81,6 +100,5 @@ export function getOrganizationSchema() {
     },
     sameAs: Object.values(siteConfig.social),
     taxID: siteConfig.legal.pan,
-    nonprofitStatus: "Nonprofit501c3",
   };
 }

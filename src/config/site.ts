@@ -11,15 +11,15 @@ export const siteConfig = {
   gurmukhiWordmark: "ਵਾਹਿਗੁਰੂ",
   gurmukhiMotto: "ੴ • ਸਰਬੱਤ ਦਾ ਭਲਾ",
   description:
-    "Waheguru Foundation is a non-profit humanitarian organization inspired by Sikh values of selfless service (seva) and the universal welfare of all (Sarbat Da Bhala).",
+    "Waheguru Foundation is a Sikh-inspired NGO in Mohali, Punjab, serving Chandigarh and communities across India through education, healthcare, langar, and humanitarian relief.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://wahegurufoundation.org",
-  ogImage: "/brand/og-image.jpg",
+  ogImage: "/brand/langar.jpeg",
   
   isDemoData: process.env.NEXT_PUBLIC_DEMO_DATA === "true" || process.env.NODE_ENV !== "production",
   demoNotice: "Preview Environment: Content, statistics, and person details are illustrative placeholders.",
 
   contact: {
-    email: "contact@wahegurufoundation.org",
+    email: "wahegurufoundationindia@gmail.com",
     donationsEmail: "donate@wahegurufoundation.org",
     phone: "+91 7986262556",
     tollFree: "1800-123-SEVA (7382)",
@@ -57,16 +57,22 @@ export const siteConfig = {
 
   seo: {
     titleTemplate: "%s | Waheguru Foundation",
-    defaultTitle: "Waheguru Foundation | Humanitarian Aid, Education & Seva",
+    defaultTitle: "Waheguru Foundation | NGO in Mohali, Chandigarh & India",
     keywords: [
       "Waheguru Foundation",
-      "NGO India",
-      "Charity",
-      "Seva",
-      "Langar food relief",
-      "Child education sponsorship",
-      "Humanitarian aid",
-      "Sarbat Da Bhala",
+      "NGO in Mohali",
+      "NGO in Chandigarh",
+      "NGO in Punjab",
+      "NGO in India",
+      "charity in Mohali",
+      "education NGO India",
+      "healthcare NGO Punjab",
+      "food relief NGO India",
+      "langar seva Chandigarh",
+      "volunteer NGO Mohali",
+      "donate to NGO India",
+      "80G donation India",
+      "Sikh humanitarian foundation",
     ],
   },
 } as const;

@@ -7,9 +7,9 @@ import { siteConfig } from "@/config/site";
 import { constructMetadata } from "@/lib/metadata";
 
 export const metadata = constructMetadata({
-  title: "Contact Us & Seva Desk",
+  title: "Contact Waheguru Foundation in Mohali",
   description:
-    "Reach out to Waheguru Foundation's main trust office in New Delhi for donation enquiries, 80G receipts, and partnership support.",
+    "Contact Waheguru Foundation in Mohali, Punjab for donations, 80G receipts, volunteering, and partnerships. Serving Chandigarh and communities across India.",
   pathname: "/contact",
 });
 

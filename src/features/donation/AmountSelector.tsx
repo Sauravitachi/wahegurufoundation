@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
-import { Sparkles } from "lucide-react";
+import { Landmark, Sparkles } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { formatCurrency } from "@/lib/formatters";
 import { getImpactText } from "./schema";
@@ -44,37 +44,8 @@ export function AmountSelector({
 
   return (
     <div className="space-y-5">
-      {/* Frequency Toggle (One-Time / Monthly) */}
-      <div className="flex p-1 rounded-2xl bg-[var(--surface)] border border-[var(--border)] max-w-sm mx-auto">
-        <button
-          type="button"
-          onClick={() => onFrequencyChange("one-time")}
-          className={`flex-1 py-2 text-xs sm:text-sm font-bold rounded-xl transition-all ${
-            frequency === "one-time"
-              ? "bg-[var(--navy-700)] text-white shadow-xs"
-              : "text-[var(--navy-900)] hover:text-[var(--gold-600)]"
-          }`}
-        >
-          One-Time Gift
-        </button>
-        <button
-          type="button"
-          onClick={() => onFrequencyChange("monthly")}
-          className={`flex-1 py-2 text-xs sm:text-sm font-bold rounded-xl transition-all relative ${
-            frequency === "monthly"
-              ? "bg-[var(--navy-700)] text-white shadow-xs"
-              : "text-[var(--navy-900)] hover:text-[var(--gold-600)]"
-          }`}
-        >
-          <span>Monthly Seva Pledge</span>
-          <span className="hidden sm:inline-block ml-1 text-[10px] text-[var(--gold-300)] uppercase font-extrabold">
-            ★ Most Needed
-          </span>
-        </button>
-      </div>
-
       {/* Preset Amount Grid */}
-      <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+      {/* <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
         {PRESET_AMOUNTS.map((amt) => {
           const isSelected = value === amt && !isCustom;
           return (
@@ -92,10 +63,10 @@ export function AmountSelector({
             </button>
           );
         })}
-      </div>
+      </div> */}
 
       {/* Custom Amount Input */}
-      <div className="relative">
+      {/* <div className="relative">
         <div className="absolute left-4 top-1/2 -translate-y-1/2 font-serif font-bold text-lg text-[var(--navy-900)]">
           ₹
         </div>
@@ -107,18 +78,58 @@ export function AmountSelector({
           onChange={handleCustomChange}
           className="pl-9 h-13 text-base font-medium rounded-xl border-[var(--border)] bg-white"
         />
-      </div>
+      </div> */}
 
-      {/* "What Your Gift Does" Helper Callout */}
-      <div className="p-4 rounded-xl bg-[var(--gold-100)]/80 border border-[var(--gold-300)]/70 flex items-start gap-3 text-xs sm:text-sm text-[var(--navy-900)]">
-        <Sparkles className="w-5 h-5 text-[var(--gold-600)] shrink-0 mt-0.5" />
-        <div>
-          <strong className="font-semibold block mb-0.5">
-            What your gift of {formatCurrency(value)} achieves:
-          </strong>
-          <span className="leading-relaxed text-[var(--navy-800)]">
+      <div className="rounded-2xl border border-[var(--gold-300)]/70 bg-[var(--gold-100)]/60 p-4 sm:p-5">
+        <div className="mb-4 flex items-center gap-3">
+          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[var(--gold-300)] bg-white/80 text-[var(--gold-600)]">
+            <Landmark className="h-5 w-5" aria-hidden="true" />
+          </div>
+          <div>
+            <h3 className="text-sm font-semibold text-[var(--navy-900)] sm:text-base">
+              Bank transfer
+            </h3>
+            <p className="text-xs text-[var(--navy-800)] sm:text-sm">
+              Make your contribution directly to our account.
+            </p>
+          </div>
+        </div>
+
+        <dl className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+          <div className="rounded-xl border border-[var(--gold-300)]/50 bg-white/75 px-3 py-2.5 sm:col-span-2">
+            <dt className="text-[11px] font-medium uppercase tracking-wide text-[var(--text-muted)]">
+              Account number
+            </dt>
+            <dd className="mt-0.5 break-all font-mono text-sm font-semibold tracking-wide text-[var(--navy-900)]">
+              9169002100002035
+            </dd>
+          </div>
+          <div className="rounded-xl border border-[var(--gold-300)]/50 bg-white/75 px-3 py-2.5">
+            <dt className="text-[11px] font-medium uppercase tracking-wide text-[var(--text-muted)]">
+              IFSC code
+            </dt>
+            <dd className="mt-0.5 font-mono text-sm font-semibold tracking-wide text-[var(--navy-900)]">
+              PUNB0916900
+            </dd>
+          </div>
+          <div className="rounded-xl border border-[var(--gold-300)]/50 bg-white/75 px-3 py-2.5">
+            <dt className="text-[11px] font-medium uppercase tracking-wide text-[var(--text-muted)]">
+              Account holder
+            </dt>
+            <dd className="mt-0.5 text-sm font-semibold text-[var(--navy-900)]">
+              Waheguru Foundation
+            </dd>
+          </div>
+        </dl>
+
+        <div className="mt-4 flex items-start gap-2.5 border-t border-[var(--gold-300)]/60 pt-3">
+          <Sparkles
+            className="mt-0.5 h-4 w-4 shrink-0 text-[var(--gold-600)]"
+            aria-hidden="true"
+          />
+          <p className="text-xs leading-relaxed text-[var(--navy-800)] sm:text-sm">
             {impactMessage}
-          </span>
+          </p>
         </div>
       </div>
     </div>
