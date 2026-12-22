@@ -121,6 +121,7 @@ Open [http://localhost:3000](http://localhost:3000) to view the application.
 | `pnpm test:watch` | Runs Vitest in interactive watch mode |
 | `pnpm test:e2e` | Runs Playwright smoke tests (homepage loads, donation validation) |
 | `pnpm build` | Compiles production Next.js application bundle |
+| `pnpm export` | Generates the static website in `out/` |
 | `pnpm start` | Runs compiled production build locally |
 
 ---
